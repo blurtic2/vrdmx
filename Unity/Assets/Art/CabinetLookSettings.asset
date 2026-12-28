@@ -1,0 +1,192 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4978fb4defebda44abc7ad74eaad7fe, type: 3}
+  m_Name: CabinetLookSettings
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::VRDanceManiax.EditorTools.CabinetLookSettings
+  materials:
+  - name: CabinetFront
+    color: {r: 0.05, g: 0.05, b: 0.06, a: 1}
+    metallic: 0.15
+    smoothness: 0.62
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: CabinetSide
+    color: {r: 0.88, g: 0.89, b: 0.91, a: 1}
+    metallic: 0
+    smoothness: 0.42
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: FramePaint
+    color: {r: 0.62, g: 0.42, b: 0.9, a: 1}
+    metallic: 0.45
+    smoothness: 0.5
+    emission: {r: 0.05, g: 0.026, b: 0.105, a: 1}
+  - name: Stainless
+    color: {r: 0.72, g: 0.73, b: 0.75, a: 1}
+    metallic: 1
+    smoothness: 0.7
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: SilverRim
+    color: {r: 0.92, g: 0.92, b: 0.94, a: 1}
+    metallic: 1
+    smoothness: 0.5
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: Chrome
+    color: {r: 0.84, g: 0.85, b: 0.87, a: 1}
+    metallic: 1
+    smoothness: 0.93
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: BlackPlastic
+    color: {r: 0.04, g: 0.04, b: 0.045, a: 1}
+    metallic: 0
+    smoothness: 0.35
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: PodShell
+    color: {r: 0.74, g: 0.75, b: 0.75, a: 1}
+    metallic: 0
+    smoothness: 0.5
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: PodDark
+    color: {r: 0.03, g: 0.03, b: 0.035, a: 1}
+    metallic: 0
+    smoothness: 0.75
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: PodLight
+    color: {r: 0.95, g: 0.96, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.92
+    emission: {r: 0.135, g: 0.13800001, b: 0.15, a: 0.15}
+  - name: SensorLens
+    color: {r: 0.01, g: 0.01, b: 0.012, a: 1}
+    metallic: 0
+    smoothness: 0.95
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: MonitorPanel
+    color: {r: 1, g: 1, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.92
+    emission: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+  - name: MarqueePanel
+    color: {r: 0.98, g: 0.88, b: 0.7, a: 1}
+    metallic: 0
+    smoothness: 0.6
+    emission: {r: 1.372, g: 1.19, b: 0.90999997, a: 1.4}
+  - name: MarqueeArt
+    color: {r: 1, g: 1, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.75
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: SpeakerGrille
+    color: {r: 0.1, g: 0.1, b: 0.11, a: 1}
+    metallic: 0.6
+    smoothness: 0.35
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: FloorMat
+    color: {r: 0.26, g: 0.22, b: 0.34, a: 1}
+    metallic: 0
+    smoothness: 0.22
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: PerforatedMesh
+    color: {r: 0.12, g: 0.12, b: 0.13, a: 1}
+    metallic: 0.7
+    smoothness: 0.4
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: ButtonSelect
+    color: {r: 1, g: 0.93, b: 0.6, a: 1}
+    metallic: 0
+    smoothness: 0.5
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: ButtonStart
+    color: {r: 0.97, g: 0.97, b: 0.97, a: 1}
+    metallic: 0
+    smoothness: 0.5
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: SpotPink
+    color: {r: 0.95, g: 0.45, b: 0.75, a: 1}
+    metallic: 0
+    smoothness: 0.8
+    emission: {r: 0.85499996, g: 0.40499997, b: 0.67499995, a: 0.9}
+  - name: SpotYellow
+    color: {r: 0.98, g: 0.86, b: 0.35, a: 1}
+    metallic: 0
+    smoothness: 0.8
+    emission: {r: 0.88199997, g: 0.774, b: 0.315, a: 0.9}
+  - name: SpotBlue
+    color: {r: 0.45, g: 0.62, b: 0.98, a: 1}
+    metallic: 0
+    smoothness: 0.8
+    emission: {r: 0.40499997, g: 0.55799997, b: 0.88199997, a: 0.9}
+  - name: FrontArt
+    color: {r: 1, g: 1, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.55
+    emission: {r: 0.3, g: 0.3, b: 0.3, a: 1}
+  - name: SideArt
+    color: {r: 1, g: 1, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.42
+    emission: {r: 0.22, g: 0.22, b: 0.22, a: 1}
+  - name: MarqueeSideArt
+    color: {r: 1, g: 1, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.5
+    emission: {r: 0.7, g: 0.7, b: 0.7, a: 1}
+  - name: SpeakerCone
+    color: {r: 1, g: 1, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.3
+    emission: {r: 0.35, g: 0.35, b: 0.35, a: 1}
+  - name: FloorMatArt
+    color: {r: 1, g: 1, b: 1, a: 1}
+    metallic: 0
+    smoothness: 0.38
+    emission: {r: 0.18, g: 0.18, b: 0.18, a: 1}
+  - name: SpeakerShell
+    color: {r: 0.13, g: 0.13, b: 0.14, a: 1}
+    metallic: 0
+    smoothness: 0.55
+    emission: {r: 0.004, g: 0.004, b: 0.005, a: 1}
+  - name: BracketPaint
+    color: {r: 0.17, g: 0.18, b: 0.2, a: 1}
+    metallic: 0.2
+    smoothness: 0.45
+    emission: {r: 0.006, g: 0.006, b: 0.008, a: 1}
+  - name: DecalPurple
+    color: {r: 0.408, g: 0.275, b: 0.698, a: 1}
+    metallic: 0
+    smoothness: 0.55
+    emission: {r: 0.042, g: 0.018, b: 0.134, a: 1}
+  - name: DecalWhite
+    color: {r: 0.925, g: 0.925, b: 0.95, a: 1}
+    metallic: 0
+    smoothness: 0.55
+    emission: {r: 0.251, g: 0.251, b: 0.267, a: 1}
+  - name: DecalBlack
+    color: {r: 0.035, g: 0.035, b: 0.05, a: 1}
+    metallic: 0
+    smoothness: 0.55
+    emission: {r: 0, g: 0, b: 0, a: 1}
+  - name: DecalGray
+    color: {r: 0.62, g: 0.62, b: 0.68, a: 1}
+    metallic: 0
+    smoothness: 0.55
+    emission: {r: 0.103, g: 0.103, b: 0.126, a: 1}
+  brushedTiling: 10
+  brushedStrength: 0.025
+  holeSpacingMm: 2.79
+  marqueePicture: {fileID: 2800000, guid: e2a76e18868b0e247b8d8d6e4e1dd59d, type: 3}
+  marqueeGlow: 1.5
+  marqueeGlowWithoutPicture: {r: 0.98, g: 0.85, b: 0.65, a: 1}
+  spotDiscOpacity: 0.72
+  ssaoEnabled: 1
+  ssaoIntensity: 1.2
+  ssaoRadius: 0.05
+  ssaoDirectLighting: 0.3
+  ssaoSamples: 2

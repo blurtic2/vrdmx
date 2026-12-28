@@ -1,0 +1,37 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.suo
+*.user
+.vs/
+.vscode/
+
+# Your own avatar models
+Unity/Assets/Avatars/
+Unity/Assets/Avatars.meta
+/Avatars/
+/*.vrm
+
+# What UniVRM unpacks from the arm model on import (prefab, meshes, textures...): made again from HoloArms.vrm
+Unity/Assets/Resources/VRDanceManiax/HoloArms/HoloArms.*/
+Unity/Assets/Resources/VRDanceManiax/HoloArms/HoloArms.*.meta
+Unity/Assets/Resources/VRDanceManiax/HoloArms/HoloArms.prefab
+!Unity/Assets/Resources/VRDanceManiax/HoloArms/HoloArms.vrm.meta
+
+# Play recordings (motion logs and game video for rendering later)
+Recordings/
+
+# Unity crash-recovery scenes
+Unity/Assets/_Recovery/
+Unity/Assets/_Recovery.meta
+
+# OS
+Thumbs.db
+.DS_Store

@@ -26,7 +26,7 @@
 
 local exports = {
 	name = "vrdmx",
-	version = "0.4.0",
+	version = "0.4.1",
 	description = "VRDMX input link",
 	license = "MIT",
 	author = { name = "VRDanceManiax" } }
@@ -449,12 +449,17 @@ function vrdmx.startplugin()
 		outputs, output_names, readers, next_scan, next_full, scanned_once = {}, {}, {}, 0, 0, false
 	end)
 
-	frame_subscription = emu.add_machine_frame_notifier(function ()
+	-- The inputs are read and pressed in the periodic callback, not in the frame notifier: MAME runs it once per
+	-- frame after its speed throttle, just before it latches the inputs for the next frame. The latching is a frame
+	-- notifier too, registered before this plugin's, so a press made in ours waited one more frame (measured
+	-- 2026-12-29: 75 ms from input to picture, 59 ms this way). Commands wait for the frame notifier, so their
+	-- replies carry the same frame numbers as before.
+	local pressed_since_frame, commands = 0, {}
+
+	local function apply_inputs()
 		if not active then return end
 		-- every input pressed at any point since the last frame counts as pressed for this frame, so a quick
 		-- tap that starts and ends between two MAME frames is not lost
-		frame_count = frame_count + 1
-		local pressed_this_frame = 0
 		if socket then
 			local data = socket:read(512)
 			if data and #data > 0 then
@@ -464,9 +469,9 @@ function vrdmx.startplugin()
 					local v = tonumber(line)
 					if v then
 						state = math.tointeger(v) or 0
-						pressed_this_frame = pressed_this_frame | state
+						pressed_since_frame = pressed_since_frame | state
 					elseif line:sub(1, 4) == "REC " or line:sub(1, 4) == "PIX " or line:sub(1, 4) == "SND " or line == "MARK" then
-						handle_command(line)
+						table.insert(commands, line)
 					end
 				end
 				buffer = buffer:match("[^\n]*$") or ""
@@ -475,7 +480,7 @@ function vrdmx.startplugin()
 		elseif now() - last_data > 2.0 then
 			open_socket()            -- listening failed earlier: try again every 2 s
 		end
-		local applied = state | pressed_this_frame
+		local applied = state | pressed_since_frame
 		for bit, field in pairs(fields) do
 			if (applied >> bit) & 1 == 1 then
 				field:set_value(1)
@@ -483,6 +488,16 @@ function vrdmx.startplugin()
 				field:clear_value()
 			end
 		end
+	end
+	emu.register_periodic(apply_inputs)
+
+	frame_subscription = emu.add_machine_frame_notifier(function ()
+		if not active then return end
+		frame_count = frame_count + 1
+		pressed_since_frame = 0
+		local list = commands
+		commands = {}
+		for _, line in ipairs(list) do handle_command(line) end
 		send_outputs()
 	end)
 

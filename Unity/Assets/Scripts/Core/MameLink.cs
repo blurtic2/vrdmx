@@ -152,7 +152,7 @@ namespace VRDanceManiax
 
         /// <summary>The plugin version this app was made with. An older plugin (or one that sends no version,
         /// before 0.2.0) still takes inputs, but may lack newer parts such as the screen pixels.</summary>
-        public const string ExpectedPluginVersion = "0.4.0";
+        public const string ExpectedPluginVersion = "0.4.1";
         volatile string _pluginVersion, _pluginFeatures, _mameVersion;
         long _connectedTicks;
         /// <summary>From the plugin's "V" line, sent every second; null until one arrived.</summary>

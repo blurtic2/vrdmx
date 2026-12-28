@@ -2,7 +2,7 @@
   "plugin": {
 	"name": "vrdmx",
 	"description": "VRDMX input link (sensor states from the Unity app over 127.0.0.1)",
-	"version": "0.4.0",
+	"version": "0.4.1",
 	"author": "VRDMX",
 	"type": "plugin",
 	"start": "true"

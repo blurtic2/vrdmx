@@ -262,6 +262,10 @@ The app uses these three avatars by VRoid Project (pixiv), from VRoid Hub, as it
 
 All three are released under [CC0](https://creativecommons.org/publicdomain/zero/1.0/): free to edit and use.
 
+This project was developed with the help of Anthropic's Claude Code.
+
 ## License
 
 VRDMX is released under the [MIT License](LICENSE). The licenses of the libraries it uses are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+
+The rights to the Dance Maniax name and game belong to KONAMI and any other respective owners, and are not covered by this project's license.

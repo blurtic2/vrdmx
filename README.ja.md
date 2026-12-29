@@ -262,6 +262,10 @@ VRoidプロジェクト (ピクシブ)がVRoid Hubで公開している次の3�
 
 いずれも[CC0](https://creativecommons.org/publicdomain/zero/1.0/)で公開されており、自由に改変して使えます。
 
+このプロジェクトは、AnthropicのClaude Codeを活用して開発しました。
+
 ## ライセンス
 
 VRDMXは[MITライセンス](LICENSE)で公開しています。使用しているライブラリのライセンスは[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)にあります。
+
+Dance Maniaxの名称とゲームに関する権利は、KONAMIなど各権利者に帰属し、このプロジェクトのライセンスには含まれません。

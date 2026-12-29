@@ -262,6 +262,10 @@ VRoid 프로젝트(pixiv)가 VRoid Hub에 공개한 아래 세 아바타를 앱 
 
 셋 모두 [CC0](https://creativecommons.org/publicdomain/zero/1.0/)로 공개되어 있어 자유롭게 수정하고 사용할 수 있습니다.
 
+이 프로젝트는 Anthropic의 Claude Code를 활용해 개발했습니다.
+
 ## 라이선스
 
 VRDMX는 [MIT 라이선스](LICENSE)로 공개합니다. 함께 사용한 라이브러리의 라이선스는 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)에 있습니다.
+
+Dance Maniax의 명칭과 게임에 대한 권리는 KONAMI 등 각 권리자에게 있으며, 이 프로젝트의 라이선스에 포함되지 않습니다.
